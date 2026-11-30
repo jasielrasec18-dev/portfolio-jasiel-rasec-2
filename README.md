@@ -58,7 +58,7 @@ Todas as informações vêm do currículo e dos projetos publicados. Os projetos
 - Diagrama SVG animado do fluxo de uma requisição (client → ui → api → auth/db → ai).
 
 **Conteúdo**
-- Sete projetos como estudos de caso, com layouts variados: destaques (FinTrack AI, SyntaxWear), faixa de projeto comercial (Anny Beatriz) e grade complementar.
+- Oito projetos como estudos de caso, com layouts variados: destaques (FinTrack AI, SyntaxWear), faixa de projeto comercial (Anny Beatriz) e grade complementar.
 - Especialidades com glifos próprios, stack organizada por categoria com ícones oficiais (Simple Icons), timeline de experiência, formação e certificações.
 
 **Contato**

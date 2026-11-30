@@ -167,8 +167,36 @@ export const projects: Project[] = [
     note: 'Projeto guiado do Builders Club. A marca "Atelier" e o relógio "Tempo 40" são fictícios, criados para estudo.',
   },
   {
-    slug: 'botflix',
+    slug: 'soda-diet',
     index: '06',
+    name: 'Soda — Puro Zero',
+    category: '3D Landing Page / Creative',
+    kind: 'autoral',
+    layout: 'compact',
+    summary:
+      'Site multipágina de uma marca fictícia de refrigerante zero açúcar, com lata 3D interativa que segue o cursor, frutas que reagem ao mouse e troca de sabor animada. HTML, CSS e JavaScript puros, sem build.',
+    features: [
+      'Lata 3D com <model-viewer> que acompanha o cursor',
+      'Troca de sabor com giro da lata e troca de textura animada com GSAP',
+      'Seis páginas: ingredientes, perfil de sabor, sustentabilidade, avaliações com filtro e contato',
+      'Formulário de contato com validação e FAQ',
+      'Menu hambúrguer e layout empilhado no celular; respeita movimento reduzido',
+    ],
+    tech: ['HTML5', 'CSS3', 'JavaScript', 'GSAP', 'model-viewer', 'Vercel'],
+    architecture: [
+      { role: 'página', tech: ['HTML5', 'CSS3', 'JavaScript'] },
+      { role: '3d', tech: ['model-viewer'] },
+      { role: 'motion', tech: ['GSAP'] },
+    ],
+    links: [
+      { label: 'Abrir site', href: 'https://soda-diet-landing.vercel.app/', kind: 'demo' },
+      { label: 'Código-fonte', href: `${GH}/soda-diet-landing`, kind: 'code' },
+    ],
+    note: 'Projeto conceitual. "Soda" é uma marca fictícia; avaliações e contatos são ilustrativos.',
+  },
+  {
+    slug: 'botflix',
+    index: '07',
     name: 'Botflix',
     category: 'Web Application / AI Integration',
     kind: 'autoral',
@@ -193,7 +221,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'aura-studio',
-    index: '07',
+    index: '08',
     name: 'Aura Studio',
     category: 'Creative Landing Page',
     kind: 'autoral',
